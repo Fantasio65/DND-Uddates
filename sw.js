@@ -1,4 +1,4 @@
-const version="1460b576585eb0a6",files=["index.html", "manifest.webmanifest", "icon-180.png", "icon-192.png", "icon-512.png"];
+const version="bd692c9568db032f",files=["index.html", "manifest.webmanifest", "icon-180.png", "icon-192.png", "icon-512.png"];
 const prefix='dice-'+self.registration.scope+'-',name=prefix+version
 self.addEventListener('install',event=>event.waitUntil((async()=>{
  const cache=await caches.open(name)
